@@ -13,9 +13,16 @@
 
 **Updating an existing copy?** Press <kbd>Ctrl+Alt+B</kbd> in your current version to [back up your library](saving-and-recovery.md). Save any open maps you want to keep, then close Atlas. The library stays in your Windows profile when you change the program folder.
 
-1. [Download Atlas for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip). If you’re on the Releases page, choose **Atlas-Windows-x64.zip**. The automatic source archives contain this guide.
-2. Right-click the ZIP, choose **Extract All** and pick a new folder. Keep the extracted files together.
-3. Open **Atlas.exe**. This portable preview is unsigned. If the WebView2 Runtime is missing, use Microsoft’s [WebView2 Runtime download](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and choose **Evergreen Bootstrapper**. For offline installation, choose the **x64 Evergreen Standalone Installer**.
+For the quickest start on **Windows x64**, [download Atlas.exe](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas.exe), save it in a folder you can find again and open it. The editor and handbook are in that one file. There’s no installer.
+
+| Other downloads | When to use them |
+| --- | --- |
+| [Full Windows ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) | The same EXE, an offline handbook, printable notices and dependency source archives. Right-click the ZIP, choose **Extract All** and open **Atlas.exe** in the extracted folder. |
+| [Offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) | Open the HTML file in a browser, even on a computer without Atlas. |
+
+This portable preview is unsigned. If the WebView2 Runtime is missing, use Microsoft’s [WebView2 Runtime download](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and choose **Evergreen Bootstrapper**. For offline installation, choose the **x64 Evergreen Standalone Installer**.
+
+You can find version details and license notices under **F1 → About**. On GitHub, the automatic source archives contain the player guides. Choose **Atlas.exe** or the Windows ZIP to get the editor.
 
 ## With a game installed
 
@@ -70,7 +77,7 @@ The list changes with the map. Here, choosing the chapel in Millbrook centers th
 
 Press <kbd>F1</kbd>. **Current tool** explains the pointer and keyboard controls. **Picture guide** walks through an example on its own map. Choose **Handbook** for the complete instructions, even when you have a stroke waiting for review. It opens at your current topic.
 
-Inside the handbook press <kbd>Ctrl+F</kbd> and type a word such as **bridge**. <kbd>Enter</kbd> or <kbd>F3</kbd> moves to the next match. <kbd>Shift+F3</kbd> goes back. Choose **Contents** to start over, **Back to guide** or <kbd>Esc</kbd> to return to quick help, or **Back to map** to continue editing. Outside the app you can open `Handbook.html` beside the program and use the browser’s Find command.
+Inside the handbook press <kbd>Ctrl+F</kbd> and type a word such as **bridge**. <kbd>Enter</kbd> or <kbd>F3</kbd> moves to the next match. <kbd>Shift+F3</kbd> goes back. Choose **Contents** to start over, **Back to guide** or <kbd>Esc</kbd> to return to quick help, or **Back to map** to continue editing. Outside Atlas, open the [downloaded handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) or `Handbook.html` from the ZIP and use your browser’s Find command.
 
 ---
 

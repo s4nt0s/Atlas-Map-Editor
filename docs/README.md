@@ -1,6 +1,6 @@
 # Atlas mapmaker’s guide
 
-[Download for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) · [54-second tour](tour.md) · [Shortcuts](keyboard-controls.md) · [Commands](commands.md) · [Map terms](terms.md)
+[Atlas.exe for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas.exe) · [Offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) · [Video tour](tour.md) · [Shortcuts](keyboard-controls.md) · [Commands](commands.md) · [Map terms](terms.md)
 
 **New to Atlas?** [Connect your game](getting-started.md), [find the tools](editor-controls.md) and [build Copper Crossing](first-map.md), a two-player map with a river, two bridges and equal starting ore. For a lesson inside Atlas, press **Shift+F1**.
 
@@ -27,7 +27,7 @@
 - **Ctrl+Shift+S** writes a portable `.atlas` project you can edit later.
 - **Ctrl+E** exports a file for the game. Keep your project too.
 
-Press **F1** for help with the current tool. For an offline copy of the illustrated handbook, open `Handbook.html` beside `Atlas.exe`.
+Press **F1** for help with the current tool. Choose **Handbook** for all 20 chapters inside Atlas. The [separate HTML handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) opens in your browser without an internet connection.
 
 Spotted a missing step? You can suggest a correction in an issue or edit a guide in a pull request.
 
