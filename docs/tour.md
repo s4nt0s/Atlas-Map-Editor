@@ -1,6 +1,6 @@
 # Atlas in 54 seconds
 
-[All guides](README.md) · [Download the 1080p video](https://github.com/s4nt0s/Atlas-Map-Editor/releases/download/v0.26.0/Atlas-Editor-Tour.mp4) · [English captions](tour/Atlas-Editor-Tour.vtt)
+[All guides](README.md) · [Download the 1080p video](https://github.com/s4nt0s/Atlas-Map-Editor/releases/download/v0.26.1/Atlas-Editor-Tour.mp4) · [English captions](tour/Atlas-Editor-Tour.vtt)
 
 https://github.com/user-attachments/assets/60bb1d8b-45e7-48b5-8f92-323115247cd5
 

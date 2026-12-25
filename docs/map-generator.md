@@ -6,6 +6,7 @@
 - [Choose a version](#choose-a-version)
 - [Study and generate Quick Match maps](#study-and-generate-quick-match-maps)
 - [Describe a map offline](#describe-a-map-offline)
+- [Build a map with OpenRouter](#build-a-map-with-openrouter) · [Example prompts](#example-prompts)
 - [Sketchbook away from the editor](#sketchbook-away-from-the-editor)
 
 Choose a river, a ridge or a town that creates a decision. Sketch the important routes, compare several layouts and then refine one by hand.
@@ -98,16 +99,87 @@ Press <kbd>Ctrl+Shift+G</kbd> and choose **Local**. Try “2v2 on a river, two b
 
 Use **Revise** to try “widen by 12 and reduce water to 20%”. Compare the two layouts. Check which suggestions to keep. Verify starts, water, roads and landmarks when you switch from the sketch to game terrain.
 
+## Build a map with OpenRouter
+
+Press <kbd>Ctrl+Shift+G</kbd> in Atlas and choose **OpenRouter**. Pick a mode and try an **Example prompt**. Clicking an example fills the text box for free. Edit the wording, or choose **Restore my text** to bring back a draft you were writing.
+
+![Rookwater Bend selected in Recipe + sketch, with team sizes on the example buttons and the model, empty key field and cost estimate on the right](images/prompt.jpg)
+
+| If you want to… | Choose | Try |
+| --- | --- | --- |
+| Set the player count, terrain, economy and lighting | **Recipe** | **Frostline Pass** |
+| Choose where rivers, bridges, towns or starts go | **Recipe + sketch** | **Rookwater Bend**, **Lantern District**, **Glass Harbor** or **Mirage Relay** |
+| Change a recipe you already like | **Revise** | **After dark** |
+
+> [!IMPORTANT]
+> **Only Send one request submits your prompt.** Enter your own key in **OpenRouter API key**. Keep private details out of the text. Check the model, rates and request limit, then choose **Review outgoing text**. The limit checks an estimate for one request. Actual charges can vary, even if you cancel or reject the result. Set a limit on your key in OpenRouter to control total spending. Choose **Local** to stay offline.
+
+Atlas starts with GPT-6 Luna Pro when you select OpenRouter. Use **Fetch models** to see current options and rates. The model proposes settings and up to 16 sketch marks. Atlas fits them to the terrain on your computer. Your map, game art and original recipe stay local. [Read about privacy](privacy.md).
+
+### Example prompts
+
+Start with the game, players and map size. Name the terrain features you want and the ones to leave out. Describe routes from a player’s point of view. “Keep a dry crossing if both bridges go down” gives the model a useful constraint. Each example below is editable inside Atlas.
+
+#### 1v1 · Frostline Pass
+
+**Recipe**
+
+> Build Frostline Pass, a Red Alert 2 (base game) 1v1 on Snow, 86 x 78, seed 634281. Two sides should play the same after a half turn. I want ridge battlegrounds with slopes and ramps, winter sun, pine woods with open flanking lanes, plentiful ore but just a little contested gem income, and ambient sound. No lakes, rivers, bridges, towns, roads or oil derricks.
+
+Compare space for the first refinery and the routes around the ridges from each start.
+
+#### 1v1 · Rookwater Bend
+
+**Recipe + sketch**
+
+> Make Rookwater Bend for Yuri's Revenge, 1v1, temperate, 92 x 82, seed 395612. Asymmetric at dawn. Sketch a narrow winding river from north to south, with one bridge near the top and another near the bottom. Leave a wide dry crossing through the middle so players can still reach each other if both bridges go down. Put one start west just above center and the other east just below. Modest hills and woods, equal starting ore, a few gems and one neutral oil derrick per player. No towns or roads. Ambient sounds on.
+
+Check that the bridge approaches are on dry ground. In [Balance](balance.md), try crossing from one start to the other with bridges disabled.
+
+#### 2v2 · Lantern District
+
+**Recipe + sketch**
+
+> Make Lantern District, a four-player 2v2 for Yuri's Revenge on New Urban, 108 x 94, seed 264719. City grid at golden hour, parks, streets, tree-lined neighborhoods and ambient sound. Rotate 180 degrees. Sketch two allied starts across the top, one small lake on the west flank and a hospital on dry ground near the market. Let Atlas rotate those four marks for the other team. No bridges, cliffs or gems. Plenty of ore and one automatic neutral oil derrick per base.
+
+Check both hospitals and the distance from each base to the city. A single landmark becomes a pair after rotation.
+
+#### 3v3 · Glass Harbor
+
+**Recipe + sketch**
+
+> Create Glass Harbor for Yuri's Revenge, 3v3 on a temperate coast at dawn, 128 x 108, seed 217068. Rotate 180 degrees. Sketch just three northern starts and a bay curving in from the west edge. Add a small port town and a neutral hospital near that bay. Atlas will mirror everything. Leave a wide dry passage through the center, with no bridges. Give both teams room to build, ore, a few gems and neutral oil. Include roads, low hills, woodlands and ambient sounds.
+
+Check the approaches to both towns and the width of the middle route. Move a pin in Sketch if a town or inlet crowds the nearest base.
+
+#### 4v4 · Mirage Relay
+
+**Recipe + sketch**
+
+> Build Mirage Relay, a 4v4 desert map for Yuri's Revenge, 148 x 118, seed 870146. Rotate 180 degrees. Sketch four evenly spaced bases across the north, one rocky ridge north of an open middle lane, and one neutral airport on the west flank. Atlas will mirror them to the south and east. Use automatic starting ore, a few gems and one neutral oil derrick per player. No water, bridges, roads or towns. Sparse scrub, golden hour and desert wind.
+
+Expect eight starting derricks and two airports. Pinning extra oil on top of automatic oil creates additional sites. Set teams in the game lobby.
+
+#### Revise a recipe
+
+In the generator, choose **Refine → Revise by prompt**, then **OpenRouter**. Try **After dark**.
+
+> Switch to night, turn on ambience and add 20 points of mineral richness.
+
+Compare both previews. Clear any changes you want to skip, then choose **Use changes**. **Undo revision** restores the earlier recipe before the next edit. Atlas keeps the title, seed and drawn positions. Fitted features can move as the terrain changes.
+
+### Check the result
+
+1. Read the preview notes. Open **Sketch** to move a bridge onto water, shift a town or remove a duplicate oil pin. You can edit settings, try seeds and adjust the sketch without another request.
+2. Choose **Save plan** for the exact recipe. Even with the same seed, a new model response can change the settings or the sketch.
+3. Choose **Create map** and press <kbd>Ctrl+Shift+S</kbd> for an editable Atlas project.
+4. Run <kbd>F8</kbd>. In [Balance](balance.md), compare the first ore trip, build space, tech access and routes from every start. Equal starting resources are only one check. [Playtest both sides](export-and-playtest.md#stage-a-test-copy) before sharing a competitive map.
+
+If a request fails, read the error and check your usage before sending again. **Forget key** clears the key after a failed request. A successful response clears it automatically. To make a batch of Quick Match maps, use the [offline batch generator](#study-and-generate-quick-match-maps).
+
 ## Sketchbook away from the editor
 
 [Download Atlas Sketchbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Sketchbook.html) and open the HTML file in a browser. Choose **New**. Pinch or use the wheel to zoom. Pan with two fingers or a middle drag. Export an original plan PNG or JSON and open it in Atlas. Keep the original file. Some websites and image editors strip the recipe from a PNG.
-
-> [!WARNING]
-> **OpenRouter is optional and can cost money.**
->
-> Choose Local for offline work. The desktop OpenRouter tab uses a separate online prompt. If you use it, review the text, model, rates and request limit before **Send one request**. Processing may cost money even if you cancel or discard the answer. Keep private details out of the text. Review the returned recipe and any sketch marks before creating terrain.
-
-[What Atlas stores and what goes online](privacy.md)
 
 ---
 

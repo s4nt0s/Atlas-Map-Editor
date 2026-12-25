@@ -9,7 +9,7 @@
 | I want to… | Start here |
 | --- | --- |
 | Work from a blank map or an existing file | [Start a map](getting-started.md#choose-your-starting-point) · [Open a FinalAlert 2 map](troubleshooting.md#finalalert-2-map-opens-read-only) |
-| Generate a layout | [Try a seed](map-generator.md) · [Describe a map offline](map-generator.md#describe-a-map-offline) · [Sketch a plan](map-generator.md#sketchbook-away-from-the-editor) |
+| Generate a layout | [Try a seed](map-generator.md) · [Describe a map offline](map-generator.md#describe-a-map-offline) · [OpenRouter examples](map-generator.md#build-a-map-with-openrouter) · [Sketch a plan](map-generator.md#sketchbook-away-from-the-editor) |
 | Make competitive maps | [Study local CnCNet maps and generate a Quick Match batch](map-generator.md#study-and-generate-quick-match-maps) |
 | Shape the terrain | [Paint and adjust strokes](painting.md) · [Add low hills](cliffs-and-ramps.md#add-rolling-ground-without-cliffs) · [Build cliffs and ramps](cliffs-and-ramps.md) |
 | Get water and roads right | [Make a river](waterfalls.md) · [Build a double waterfall](waterfalls.md#make-a-double-cliff-waterfall) · [Connect roads, bridges and tunnels](roads-and-bridges.md) |
