@@ -1,0 +1,19 @@
+# This repository holds player guides and their illustrations.
+# Distribute downloads through GitHub Releases.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
+!/docs/
+!/docs/*.md
+!/docs/images/
+!/docs/images/*.webp
+!/docs/images/*.jpg
+!/docs/images/*.svg
+!/docs/tour/
+!/docs/tour/preview.webp
+!/docs/tour/poster.webp
+!/docs/tour/Atlas-Editor-Tour.vtt
