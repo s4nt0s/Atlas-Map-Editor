@@ -9,7 +9,7 @@ Atlas is a free, full-featured Windows map editor for **Command & Conquer: Red A
 [Read the mapmaker’s guide](docs/README.md) · [Download the offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) · [Watch the 54-second tour](#editor-tour)
 
 <p>
-  <a href="https://github.com/user-attachments/assets/60bb1d8b-45e7-48b5-8f92-323115247cd5">
+  <a href="#editor-tour">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/tour/poster.webp">
       <img src="docs/tour/preview.webp" width="100%" alt="Watch Atlas in 54 seconds. A street fills with buildings, water cascades over two cliffs, and five maps go through Quick Match review.">
