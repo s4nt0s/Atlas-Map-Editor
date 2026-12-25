@@ -4,7 +4,7 @@ Atlas is a free, full-featured Windows map editor for **Command & Conquer: Red A
 
 **[Download Atlas.exe for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas.exe)** &nbsp; · &nbsp; [Full ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) &nbsp; · &nbsp; [What’s new in 0.26.0](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest)
 
-[Read the mapmaker’s guide](docs/README.md) · [Download the offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) · [Follow the video](docs/tour.md)
+[Read the mapmaker’s guide](docs/README.md) · [Download the offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) · [Watch the 54-second tour](#editor-tour)
 
 <p>
   <a href="https://github.com/user-attachments/assets/60bb1d8b-45e7-48b5-8f92-323115247cd5">
@@ -15,14 +15,11 @@ Atlas is a free, full-featured Windows map editor for **Command & Conquer: Red A
   </a>
 </p>
 
-<details>
-<summary><strong>Play the 54-second editor tour here</strong></summary>
+## Editor tour
 
 https://github.com/user-attachments/assets/60bb1d8b-45e7-48b5-8f92-323115247cd5
 
-Use the speaker button for sound. [Download in 1080p](https://github.com/s4nt0s/Atlas-Map-Editor/releases/download/v0.26.0/Atlas-Editor-Tour.mp4) · [English captions](docs/tour/Atlas-Editor-Tour.vtt) · [Follow the steps](docs/tour.md)
-
-</details>
+Press play and use the speaker button for sound. [Download in 1080p](https://github.com/s4nt0s/Atlas-Map-Editor/releases/download/v0.26.0/Atlas-Editor-Tour.mp4) · [English captions](docs/tour/Atlas-Editor-Tour.vtt) · [Follow the steps](docs/tour.md)
 
 ## Get started
 
