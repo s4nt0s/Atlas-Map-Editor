@@ -4,7 +4,7 @@
 
 If the last stroke caused it, press <kbd>Ctrl+Z</kbd>. Save a separate project before trying repairs on an imported file.
 
-[Atlas won’t start](getting-started.md#download-or-update-atlas) · [FinalAlert 2 imports](#finalalert-2-map-opens-read-only) · [Black gaps](cliff-gaps.md) · [Scouting stutter](#review-ore-when-scouting-causes-stutter) · [Stuck on export](export-and-playtest.md#when-a-game-export-is-blocked)
+[Atlas won’t start](getting-started.md#download-or-update-atlas) · [Missing WebView2](getting-started.md#missing-webview2-runtime) · [FinalAlert 2 imports](#finalalert-2-map-opens-read-only) · [Black gaps](cliff-gaps.md) · [Scouting stutter](#review-ore-when-scouting-causes-stutter) · [Stuck on export](export-and-playtest.md#when-a-game-export-is-blocked)
 
 ## Read the map checks
 

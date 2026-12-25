@@ -3,6 +3,7 @@
 [All guides](README.md) · [Find a command](commands.md) · [Map terms](terms.md)
 
 - [Download or update Atlas](#download-or-update-atlas)
+- [Missing WebView2 Runtime](#missing-webview2-runtime)
 - [With a game installed](#with-a-game-installed)
 - [Without game files](#without-game-files)
 - [Choose your starting point](#choose-your-starting-point)
@@ -20,9 +21,18 @@ For the quickest start on **Windows x64**, [download Atlas.exe](https://github.c
 | [Full Windows ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) | The same EXE, an offline handbook, printable notices and dependency source archives. Right-click the ZIP, choose **Extract All** and open **Atlas.exe** in the extracted folder. |
 | [Offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) | Open the HTML file in a browser, even on a computer without Atlas. |
 
-This portable preview is unsigned. If the WebView2 Runtime is missing, use Microsoft’s [WebView2 Runtime download](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and choose **Evergreen Bootstrapper**. For offline installation, choose the **x64 Evergreen Standalone Installer**.
+This portable preview is unsigned. You can find version details and license notices under **F1 → About**. GitHub’s automatic source archives contain the player guides. Choose **Atlas.exe** or the Windows ZIP to get the editor.
 
-You can find version details and license notices under **F1 → About**. On GitHub, the automatic source archives contain the player guides. Choose **Atlas.exe** or the Windows ZIP to get the editor.
+## Missing WebView2 Runtime
+
+**Try opening Atlas first.** If it starts, skip this step. Windows 11 includes the WebView2 Runtime and most Windows 10 PCs already have it.
+
+If you see a message that the **Microsoft Edge WebView2 Runtime** is missing, open [Microsoft’s WebView2 download section](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download).
+
+- **On a connected PC**, choose **Evergreen Bootstrapper** → **Download**. Run the downloaded installer. It selects the right version for your PC.
+- **On an offline PC**, use another computer to download **Evergreen Standalone Installer** → **x64**. Copy the installer to the offline PC and run it there.
+
+Open **Atlas.exe** again. You can keep your usual default browser.
 
 ## With a game installed
 

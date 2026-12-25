@@ -1,6 +1,6 @@
 # Atlas
 
-A free Windows map editor for **Command & Conquer: Red Alert 2** and **Yuri’s Revenge**. Carve a river, raise a double waterfall or generate a set of Quick Match maps and compare each player’s access to ore.
+Atlas is a free, full-featured Windows map editor for **Command & Conquer: Red Alert 2** and **Yuri’s Revenge**. Sculpt terrain, generate skirmish maps, script missions and check competitive balance.
 
 **[Download Atlas.exe for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas.exe)** &nbsp; · &nbsp; [Full ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) &nbsp; · &nbsp; [What’s new in 0.26.0](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest)
 
@@ -26,9 +26,11 @@ Use the speaker button for sound. [Download in 1080p](https://github.com/s4nt0s/
 
 ## Get started
 
-1. Run **Atlas.exe** directly. If you chose the ZIP, extract it first. This unsigned preview needs the Microsoft Edge WebView2 Runtime. [Setup and updates](docs/getting-started.md).
+1. Run **Atlas.exe** directly. If you chose the ZIP, extract it first. This preview is unsigned. [Setup and updates](docs/getting-started.md).
 2. Choose **Locate game** and select the folder with `ra2.mix`. For Yuri’s Revenge, use the installation with `ra2md.mix` too. Game files aren’t included.
 3. Press **Shift+F1** for Map school, **Ctrl+N** for a blank map or **Ctrl+G** to generate one.
+
+**Missing WebView2?** Choose **Evergreen Bootstrapper** → **Download** on [Microsoft’s WebView2 Runtime page](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download). Run the installer, then reopen **Atlas.exe**.
 
 No game installed yet? Choose **Explore sample** to look around. **F1 → Handbook** opens the illustrated guide offline, even with just the EXE.
 
