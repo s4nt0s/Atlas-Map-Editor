@@ -21,7 +21,7 @@ For the quickest start on **Windows x64**, [download Atlas.exe](https://github.c
 | [Full Windows ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) | The same EXE, an offline handbook, printable notices and dependency source archives. Right-click the ZIP, choose **Extract All** and open **Atlas.exe** in the extracted folder. |
 | [Offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) | Open the HTML file in a browser, even on a computer without Atlas. |
 
-This portable preview is unsigned. You can find version details and license notices under **F1 → About**. GitHub’s automatic source archives contain the player guides. Choose **Atlas.exe** or the Windows ZIP to get the editor.
+This Windows release is unsigned. You can find version details and license notices under **F1 → About**. GitHub’s automatic source archives contain the player guides. Choose **Atlas.exe** or the Windows ZIP to get the editor.
 
 ## Missing WebView2 Runtime
 

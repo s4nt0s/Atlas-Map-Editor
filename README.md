@@ -2,6 +2,8 @@
 
 Atlas is a free, full-featured Windows map editor for **Command & Conquer: Red Alert 2** and **Yuri’s Revenge**. Sculpt terrain, generate skirmish maps, script missions and check competitive balance.
 
+<sub><em>Atlas is an independent community project. EA has not endorsed and does not support this product.</em></sub>
+
 **[Download Atlas.exe for Windows x64](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas.exe)** &nbsp; · &nbsp; [Full ZIP](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Windows-x64.zip) &nbsp; · &nbsp; [What’s new in 0.26.1](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest)
 
 [Read the mapmaker’s guide](docs/README.md) · [Download the offline handbook](https://github.com/s4nt0s/Atlas-Map-Editor/releases/latest/download/Atlas-Handbook.html) · [Watch the 54-second tour](#editor-tour)
@@ -23,7 +25,7 @@ Press play and use the speaker button for sound. [Download in 1080p](https://git
 
 ## Get started
 
-1. Run **Atlas.exe** directly. If you chose the ZIP, extract it first. This preview is unsigned. [Setup and updates](docs/getting-started.md).
+1. Run **Atlas.exe** directly. If you chose the ZIP, extract it first. This Windows release is unsigned. [Setup and updates](docs/getting-started.md).
 2. Choose **Locate game** and select the folder with `ra2.mix`. For Yuri’s Revenge, use the installation with `ra2md.mix` too. Game files aren’t included.
 3. Press **Shift+F1** for Map school, **Ctrl+N** for a blank map or **Ctrl+G** to generate one.
 
@@ -34,5 +36,3 @@ No game installed yet? Choose **Explore sample** to look around. **F1 → Handbo
 [Build your first 1v1 map](docs/first-map.md) · [Try a map prompt](docs/map-generator.md#build-a-map-with-openrouter) · [Keyboard shortcuts](docs/keyboard-controls.md) · [Playtest in CnCNet](docs/export-and-playtest.md#stage-a-test-copy) · [Get help](docs/troubleshooting.md)
 
 [Report a bug](https://github.com/s4nt0s/Atlas-Map-Editor/issues/new?template=bug_report.md) · [Suggest an improvement](https://github.com/s4nt0s/Atlas-Map-Editor/issues/new?template=idea.md) · [Privacy](docs/privacy.md)
-
-*Atlas is an independent community project.*
